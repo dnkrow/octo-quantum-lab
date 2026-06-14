@@ -1,0 +1,39 @@
+{
+  "experiment": "ghz_scaling",
+  "timestamp": "2026-06-11T11:49:57.247385+00:00",
+  "target": "fake",
+  "backend": "fake_sherbrooke",
+  "shots": 4096,
+  "sizes": [
+    {
+      "n": 2,
+      "populations": 0.980712890625,
+      "x_parity": 0.97265625,
+      "fidelity_est": 0.9766845703125
+    },
+    {
+      "n": 3,
+      "populations": 0.9716796875,
+      "x_parity": 0.95068359375,
+      "fidelity_est": 0.961181640625
+    },
+    {
+      "n": 4,
+      "populations": 0.9619140625,
+      "x_parity": 0.9208984375,
+      "fidelity_est": 0.94140625
+    },
+    {
+      "n": 5,
+      "populations": 0.9228515625,
+      "x_parity": 0.873046875,
+      "fidelity_est": 0.89794921875
+    },
+    {
+      "n": 8,
+      "populations": 0.86376953125,
+      "x_parity": 0.77392578125,
+      "fidelity_est": 0.81884765625
+    }
+  ]
+}

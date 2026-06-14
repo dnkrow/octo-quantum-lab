@@ -1,0 +1,47 @@
+{
+  "experiment": "ghz_scaling",
+  "timestamp": "2026-06-11T12:02:59.673660+00:00",
+  "target": "ibm",
+  "backend": "ibm_marrakesh",
+  "shots": 4096,
+  "topology": "tree",
+  "dynamical_decoupling": false,
+  "sizes": [
+    {
+      "n": 15,
+      "populations": 0.556884765625,
+      "x_parity": 0.44091796875,
+      "fidelity_est": 0.4989013671875
+    },
+    {
+      "n": 17,
+      "populations": 0.537109375,
+      "x_parity": 0.54736328125,
+      "fidelity_est": 0.542236328125
+    },
+    {
+      "n": 18,
+      "populations": 0.574951171875,
+      "x_parity": 0.42578125,
+      "fidelity_est": 0.5003662109375
+    },
+    {
+      "n": 20,
+      "populations": 0.469970703125,
+      "x_parity": 0.29541015625,
+      "fidelity_est": 0.3826904296875
+    },
+    {
+      "n": 22,
+      "populations": 0.44384765625,
+      "x_parity": 0.32763671875,
+      "fidelity_est": 0.3857421875
+    },
+    {
+      "n": 25,
+      "populations": 0.25927734375,
+      "x_parity": 0.21630859375,
+      "fidelity_est": 0.23779296875
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "experiment": "ghz_scaling",
+  "timestamp": "2026-06-11T11:57:18.997816+00:00",
+  "target": "ibm",
+  "backend": "ibm_marrakesh",
+  "shots": 4096,
+  "sizes": [
+    {
+      "n": 16,
+      "populations": 0.701416015625,
+      "x_parity": 0.5322265625,
+      "fidelity_est": 0.6168212890625
+    },
+    {
+      "n": 17,
+      "populations": 0.68505859375,
+      "x_parity": 0.47265625,
+      "fidelity_est": 0.578857421875
+    }
+  ]
+}

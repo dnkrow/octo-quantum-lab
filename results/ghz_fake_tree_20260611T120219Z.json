@@ -1,0 +1,35 @@
+{
+  "experiment": "ghz_scaling",
+  "timestamp": "2026-06-11T12:02:19.855895+00:00",
+  "target": "fake",
+  "backend": "fake_sherbrooke",
+  "shots": 4096,
+  "topology": "tree",
+  "dynamical_decoupling": false,
+  "sizes": [
+    {
+      "n": 2,
+      "populations": 0.978515625,
+      "x_parity": 0.9677734375,
+      "fidelity_est": 0.97314453125
+    },
+    {
+      "n": 4,
+      "populations": 0.959228515625,
+      "x_parity": 0.91796875,
+      "fidelity_est": 0.9385986328125
+    },
+    {
+      "n": 8,
+      "populations": 0.829833984375,
+      "x_parity": 0.7451171875,
+      "fidelity_est": 0.7874755859375
+    },
+    {
+      "n": 12,
+      "populations": 0.67822265625,
+      "x_parity": 0.53271484375,
+      "fidelity_est": 0.60546875
+    }
+  ]
+}

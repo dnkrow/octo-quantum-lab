@@ -1,0 +1,14 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets IBM Quantum (jamais committés — stockés dans ~/.qiskit/)
+.qiskit/
+qiskit-ibm.json
+*.token
+
+# Système
+.DS_Store
+Thumbs.db

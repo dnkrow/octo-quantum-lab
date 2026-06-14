@@ -1,0 +1,63 @@
+{
+  "experiment": "ghz_scaling",
+  "timestamp": "2026-06-11T11:51:00.964911+00:00",
+  "target": "ibm",
+  "backend": "ibm_marrakesh",
+  "shots": 4096,
+  "sizes": [
+    {
+      "n": 2,
+      "populations": 0.982177734375,
+      "x_parity": 0.9482421875,
+      "fidelity_est": 0.9652099609375
+    },
+    {
+      "n": 3,
+      "populations": 0.936279296875,
+      "x_parity": 0.921875,
+      "fidelity_est": 0.9290771484375
+    },
+    {
+      "n": 4,
+      "populations": 0.9130859375,
+      "x_parity": 0.904296875,
+      "fidelity_est": 0.90869140625
+    },
+    {
+      "n": 5,
+      "populations": 0.856689453125,
+      "x_parity": 0.8251953125,
+      "fidelity_est": 0.8409423828125
+    },
+    {
+      "n": 6,
+      "populations": 0.853271484375,
+      "x_parity": 0.83349609375,
+      "fidelity_est": 0.8433837890625
+    },
+    {
+      "n": 8,
+      "populations": 0.802001953125,
+      "x_parity": 0.79443359375,
+      "fidelity_est": 0.7982177734375
+    },
+    {
+      "n": 10,
+      "populations": 0.784912109375,
+      "x_parity": 0.74560546875,
+      "fidelity_est": 0.7652587890625
+    },
+    {
+      "n": 12,
+      "populations": 0.792724609375,
+      "x_parity": 0.66748046875,
+      "fidelity_est": 0.7301025390625
+    },
+    {
+      "n": 15,
+      "populations": 0.732421875,
+      "x_parity": 0.546875,
+      "fidelity_est": 0.6396484375
+    }
+  ]
+}

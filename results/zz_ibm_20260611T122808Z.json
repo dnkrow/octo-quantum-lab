@@ -1,0 +1,43 @@
+{
+  "experiment": "ramsey_zz_crosstalk",
+  "timestamp": "2026-06-11T12:28:08.899771+00:00",
+  "target": "ibm",
+  "backend": "ibm_marrakesh",
+  "shots": 1024,
+  "delays_us": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    8.0
+  ],
+  "pairs": [
+    {
+      "target": 5,
+      "control": 6,
+      "detuning_khz": -73.25818816170825,
+      "zz_khz": -6.223699342943774,
+      "slope_c0_rad_per_us": -0.4602947714882427,
+      "slope_c1_rad_per_us": -0.4993994277561303
+    },
+    {
+      "target": 11,
+      "control": 12,
+      "detuning_khz": -2.753825660777308,
+      "zz_khz": -3.014026046102801,
+      "slope_c0_rad_per_us": -0.017302796930330096,
+      "slope_c1_rad_per_us": -0.0362404810986598
+    },
+    {
+      "target": 53,
+      "control": 54,
+      "detuning_khz": 30.931639696230516,
+      "zz_khz": -2.2384000395311374,
+      "slope_c0_rad_per_us": 0.1943492240663284,
+      "slope_c1_rad_per_us": 0.18028494182635615
+    }
+  ]
+}
